@@ -1,0 +1,126 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    padding:20px;
+}
+
+header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+header h1{
+    margin-bottom:15px;
+}
+
+.search-box{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.search-box input{
+    width:300px;
+    padding:10px;
+    border-radius:6px;
+    border:1px solid gray;
+}
+
+.search-box button,
+.load button{
+    padding:10px 20px;
+    background:#ff9800;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.search-box button:hover,
+.load button:hover{
+    background:#f57c00;
+}
+
+#status{
+    text-align:center;
+    margin:20px;
+    font-size:18px;
+    color:#444;
+}
+
+/* Breed Information */
+.breed-info{
+    max-width:900px;
+    margin:0 auto 35px;
+    background:#fff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.breed-info h2{
+    color:#ff9800;
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.breed-info p{
+    margin-bottom:10px;
+    line-height:1.7;
+    font-size:17px;
+}
+
+/* Image Gallery */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.03);
+}
+
+.load{
+    text-align:center;
+    margin:30px;
+}
+
+@media(max-width:600px){
+
+    .search-box{
+        flex-direction:column;
+    }
+
+    .search-box input{
+        width:100%;
+    }
+
+    .breed-info{
+        padding:18px;
+    }
+
+    .breed-info h2{
+        font-size:26px;
+    }
+
+    .gallery img{
+        height:220px;
+    }
+}
